@@ -1,0 +1,20 @@
+# 비밀 정보 (절대 커밋 금지)
+.env
+.env.*
+!.env.example
+
+# 가상환경 / 캐시
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# 로컬에서 생성되는 벡터 DB (build_index.py로 재생성 가능)
+chroma_db/
+
+# 에디터 / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env.example
